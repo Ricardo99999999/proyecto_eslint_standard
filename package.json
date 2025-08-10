@@ -1,0 +1,23 @@
+{
+  "name": "proyecto_eslint_standard",
+  "version": "1.0.0",
+  "description": "Proyecto para la configuracion de la librería standard de eslint y que se pueda ver a tiempo real",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "npx standard",
+    "lintFix":"npx standard --fix"
+  },
+  "keywords": [
+    "eslint",
+    "standard"
+  ],
+  "author": "Osiris Alvarez",
+  "license": "MIT",
+  "devDependencies": {
+    "standard": "^17.1.2"
+  },
+  "eslintConfig": {
+    "extends":"./node_modules/standard/eslintrc.json"
+  }
+}
